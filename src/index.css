@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@theme {
+    --color-neutralSilver: #f5f7fa;
+    --color-neutralDGrey:  #4D4D4D;
+    --color-brandPrimary: #4CAF4F;
+    --color-neutralGrey:  #717171;
+    --color-grey900: #18191f;
+
+}
+header{
+    z-index: 10001 !important;
+}
+.btn-primary{
+    @apply px-7 py-2 bg-brandPrimary text-white rounded hover:bg-neutralDGrey
+    transition-all duration-300 hover:-translate-y-4
+}
